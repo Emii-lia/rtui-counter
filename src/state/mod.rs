@@ -1,9 +1,4 @@
-use color_eyre::Result;
-use color_eyre::eyre::{WrapErr};
-use crossterm::event;
-use crossterm::event::{Event, KeyCode, KeyEvent, KeyEventKind};
 use ratatui::style::Stylize;
-use ratatui::{DefaultTerminal, Frame};
 use ratatui::buffer::Buffer;
 use ratatui::layout::Rect;
 use ratatui::symbols::border;
